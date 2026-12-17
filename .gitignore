@@ -1,0 +1,7 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
