@@ -31,7 +31,7 @@ public class GlobalExceptionHandler {
                 "Erro de validação nos dados enviados"
         );
         problem.setTitle("Dados inválidos");
-        problem.setProperty("erros", erros);
+        problem.setProperty("errors", erros);
         return problem;
     }
 

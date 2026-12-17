@@ -1,0 +1,78 @@
+:root {
+  /* Paleta base */
+  --color-bg: #f4f6f9;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Tipografia */
+  --color-text: #0f172a;
+  --color-text-muted: #64748b;
+
+  /* Cor primária (azul técnico / hidráulico) */
+  --color-primary: #0369a1;
+  --color-primary-hover: #075985;
+  --color-primary-soft: #e0f2fe;
+
+  /* Cores semânticas de status */
+  --status-operacional-bg: #dcfce7;
+  --status-operacional-text: #166534;
+  --status-operacional-border: #86efac;
+
+  --status-manutencao-bg: #fef3c7;
+  --status-manutencao-text: #92400e;
+  --status-manutencao-border: #fcd34d;
+
+  --status-critico-bg: #fee2e2;
+  --status-critico-text: #991b1b;
+  --status-critico-border: #fca5a5;
+
+  /* Ações destrutivas */
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-soft: #fef2f2;
+
+  /* Espaçamento, bordas e elevação */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 28px rgba(15, 23, 42, 0.14);
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
